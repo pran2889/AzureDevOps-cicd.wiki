@@ -1,7 +1,7 @@
 Welcome to the AzureDevOps-cicd wiki!
 
-Please find below steps to create CICD pipeline to deploy Gitlab code to Azure DevOps.
-1.Go to https://azure.microsoft.com/en-in/services/devops/
+Please find below steps to create CICD pipeline to deploy Gitlab Angular code to Azure app service using Azure DevOps.
+1.Go to [DevOps Url](https://azure.microsoft.com/en-in/services/devops/)
 ***
 2.Login with Azure credentials, Click on "Start free" button.
 ***
